@@ -1,0 +1,83 @@
+{
+  "app": {
+    "title": "Regex Playground Pro",
+    "description": "Testeur de regex interactif avec surlignage, groupes de capture, cheatsheet et export multi-langages"
+  },
+  "editor": {
+    "patternPlaceholder": "Entrez un pattern regex...",
+    "textPlaceholder": "Entrez le texte de test ici...",
+    "flags": "Flags",
+    "run": "Exécuter",
+    "clear": "Effacer"
+  },
+  "flags": {
+    "global": "Global (g)",
+    "caseInsensitive": "Insensible à la casse (i)",
+    "multiline": "Multiligne (m)",
+    "dotAll": "DotAll (s)",
+    "unicode": "Unicode (u)",
+    "sticky": "Sticky (y)",
+    "indices": "Indices (d)"
+  },
+  "results": {
+    "title": "Résultats",
+    "matches": "Correspondances",
+    "noMatches": "Aucune correspondance",
+    "matchCount": "{count, plural, =0 {Aucune correspondance} =1 {1 correspondance} other {# correspondances}}",
+    "groups": "Groupes",
+    "namedGroups": "Groupes nommés",
+    "matchIndex": "Correspondance #{index}",
+    "position": "Position : {start}-{end}",
+    "fullMatch": "Correspondance complète",
+    "group": "Groupe {index}",
+    "errorTitle": "Pattern invalide",
+    "timedOut": "Timeout de la regex",
+    "timedOutHint": "La regex peut avoir un backtracking catastrophique. Essayez des quantificateurs non-greedy (*?, +?) ou des classes de caractères plus spécifiques au lieu de .*"
+  },
+  "cheatsheet": {
+    "title": "Aide-mémoire",
+    "anchors": "Ancres",
+    "charClasses": "Classes de caractères",
+    "quantifiers": "Quantificateurs",
+    "groupsSection": "Groupes & Références",
+    "lookarounds": "Lookarounds",
+    "insert": "Insérer"
+  },
+  "presets": {
+    "title": "Préréglages",
+    "apply": "Appliquer",
+    "email": "Email",
+    "emailDesc": "Détecter les adresses email",
+    "dateISO": "Date (ISO)",
+    "dateISODesc": "Détecter les dates ISO (AAAA-MM-JJ)",
+    "dateFR": "Date (FR)",
+    "dateFRDesc": "Détecter les dates françaises (JJ/MM/AAAA)",
+    "url": "URL",
+    "urlDesc": "Détecter les URLs basiques",
+    "uuid": "UUID",
+    "uuidDesc": "Détecter les UUIDs",
+    "logLine": "Ligne de log",
+    "logLineDesc": "Détecter les lignes de log avec niveau et timestamp",
+    "userPresets": "Mes préréglages",
+    "savePreset": "Sauvegarder",
+    "presetName": "Nom du préréglage",
+    "save": "Sauvegarder",
+    "delete": "Supprimer"
+  },
+  "export": {
+    "title": "Exporter le snippet",
+    "language": "Langage",
+    "copy": "Copier",
+    "download": "Télécharger",
+    "copied": "Copié !"
+  },
+  "layout": {
+    "toggleTheme": "Changer le thème",
+    "toggleLanguage": "Langue",
+    "shortcuts": "Raccourcis clavier",
+    "shortcutRun": "Exécuter la regex",
+    "shortcutCheatsheet": "Afficher l'aide-mémoire",
+    "shortcutNextMatch": "Correspondance suivante",
+    "shortcutPrevMatch": "Correspondance précédente"
+  }
+}

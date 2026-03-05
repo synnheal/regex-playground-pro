@@ -1,0 +1,83 @@
+{
+  "app": {
+    "title": "Regex Playground Pro",
+    "description": "Interactive regex tester with highlighting, capture groups, cheatsheet and multi-language export"
+  },
+  "editor": {
+    "patternPlaceholder": "Enter regex pattern...",
+    "textPlaceholder": "Enter test text here...",
+    "flags": "Flags",
+    "run": "Run",
+    "clear": "Clear"
+  },
+  "flags": {
+    "global": "Global (g)",
+    "caseInsensitive": "Case Insensitive (i)",
+    "multiline": "Multiline (m)",
+    "dotAll": "DotAll (s)",
+    "unicode": "Unicode (u)",
+    "sticky": "Sticky (y)",
+    "indices": "Indices (d)"
+  },
+  "results": {
+    "title": "Results",
+    "matches": "Matches",
+    "noMatches": "No matches found",
+    "matchCount": "{count, plural, =0 {No matches} =1 {1 match} other {# matches}}",
+    "groups": "Groups",
+    "namedGroups": "Named Groups",
+    "matchIndex": "Match #{index}",
+    "position": "Position: {start}-{end}",
+    "fullMatch": "Full match",
+    "group": "Group {index}",
+    "errorTitle": "Invalid Pattern",
+    "timedOut": "Regex timed out",
+    "timedOutHint": "The regex may have catastrophic backtracking. Try using non-greedy quantifiers (*?, +?) or more specific character classes instead of .*"
+  },
+  "cheatsheet": {
+    "title": "Cheatsheet",
+    "anchors": "Anchors",
+    "charClasses": "Character Classes",
+    "quantifiers": "Quantifiers",
+    "groupsSection": "Groups & References",
+    "lookarounds": "Lookarounds",
+    "insert": "Insert"
+  },
+  "presets": {
+    "title": "Presets",
+    "apply": "Apply",
+    "email": "Email",
+    "emailDesc": "Match email addresses",
+    "dateISO": "Date (ISO)",
+    "dateISODesc": "Match ISO dates (YYYY-MM-DD)",
+    "dateFR": "Date (FR)",
+    "dateFRDesc": "Match French dates (DD/MM/YYYY)",
+    "url": "URL",
+    "urlDesc": "Match basic URLs",
+    "uuid": "UUID",
+    "uuidDesc": "Match UUIDs",
+    "logLine": "Log Line",
+    "logLineDesc": "Match log lines with level and timestamp",
+    "userPresets": "My Presets",
+    "savePreset": "Save Current",
+    "presetName": "Preset name",
+    "save": "Save",
+    "delete": "Delete"
+  },
+  "export": {
+    "title": "Export Snippet",
+    "language": "Language",
+    "copy": "Copy",
+    "download": "Download",
+    "copied": "Copied!"
+  },
+  "layout": {
+    "toggleTheme": "Toggle theme",
+    "toggleLanguage": "Language",
+    "shortcuts": "Keyboard Shortcuts",
+    "shortcutRun": "Run regex",
+    "shortcutCheatsheet": "Toggle cheatsheet",
+    "shortcutNextMatch": "Next match",
+    "shortcutPrevMatch": "Previous match"
+  }
+}
