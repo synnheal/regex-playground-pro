@@ -1,25 +1,26 @@
 <div align="center">
 
-# Regex Playground Pro
+# 🧩 Regex Playground Pro
 
-**Write, test, and debug regular expressions with real-time matching and code export.**
+### *Write, test, and debug regular expressions with real-time matching and code export.*
 
-*Ecrivez, testez et deboguez des expressions regulieres avec correspondance en temps reel et export de code.*
+**English** · [🇫🇷 Français](README.fr.md)
 
-[English](#english) | [Francais](#francais)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Client-side](https://img.shields.io/badge/100%25-client--side-FF3D00?style=flat-square)
 
 </div>
 
 ---
 
-## English
 
-### What is Regex Playground Pro?
+## 📖 What is Regex Playground Pro?
 
 Regex Playground Pro is an advanced regular expression workbench. Write your regex with a CodeMirror-powered editor, see matches highlighted in real time, inspect capture groups, save presets, and export ready-to-use code snippets in multiple languages.
 
-### Features
-
+## ✨ Features
 - **CodeMirror Editor** — Syntax-highlighted regex editing with the one-dark theme
 - **Real-time Matching** — Matches highlighted instantly as you type
 - **Capture Groups** — Inspect named and numbered groups for each match
@@ -32,8 +33,7 @@ Regex Playground Pro is an advanced regular expression workbench. Write your reg
 - **Dark / Light Mode** — Theme toggle
 - **Bilingual UI** — Full English & French interface
 
-### Tech Stack
-
+## 🧰 Tech stack
 | Layer | Technology |
 |-------|-----------|
 | Framework | Next.js 16 (App Router + Turbopack) |
@@ -43,8 +43,7 @@ Regex Playground Pro is an advanced regular expression workbench. Write your reg
 | State | Zustand |
 | i18n | next-intl |
 
-### Getting Started
-
+## 🚀 Getting started
 ```bash
 npm install
 npm run dev
@@ -52,41 +51,15 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
----
-
-## Francais
-
-### Qu'est-ce que Regex Playground Pro ?
-
-Regex Playground Pro est un atelier avance pour les expressions regulieres. Ecrivez votre regex avec un editeur CodeMirror, voyez les correspondances surlignees en temps reel, inspectez les groupes de capture, sauvegardez des presets, et exportez des snippets de code prets a l'emploi dans plusieurs langages.
-
-### Fonctionnalites
-
-- **Editeur CodeMirror** — Edition de regex avec coloration syntaxique et theme one-dark
-- **Correspondance en Temps Reel** — Les correspondances sont surlignees instantanement
-- **Groupes de Capture** — Inspectez les groupes nommes et numerotes pour chaque match
-- **Bascule de Flags** — Activez global, insensible a la casse, multiligne, dotAll et unicode
-- **Bibliotheque de Presets** — Sauvegardez, chargez et gerez vos patterns preferes
-- **Export de Code** — Generez des snippets prets a l'emploi en JavaScript, Python, Go, etc.
-- **Aide-memoire** — Panneau de reference regex integre
-- **Web Worker** — L'execution regex se fait hors du thread principal
-- **Raccourcis Clavier** — Hotkeys pour les power-users
-- **Mode Sombre / Clair** — Bascule de theme
-- **Interface Bilingue** — Anglais et francais complets
-
-### Demarrage Rapide
-
-```bash
-npm install
-npm run dev
-```
-
-Ouvrez [http://localhost:3000](http://localhost:3000).
 
 ---
 
 <div align="center">
+<sub>
 
-**Built with Next.js, TypeScript & Tailwind CSS**
+Built with care by <b><a href="https://nathanfernandes.fr">Nathan Fernandes</a></b> — Founder of SYNN-IA · Dijon, France
 
+🌐 <a href="https://nathanfernandes.fr">Portfolio</a> · 💼 <a href="https://www.linkedin.com/in/nathan-fernandes-a5793b377/">LinkedIn</a> · 🐙 <a href="https://github.com/SynnIA">GitHub</a>
+
+</sub>
 </div>
